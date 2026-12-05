@@ -1,0 +1,19 @@
+{
+    "name":  "job-hunt-skills",
+    "owner":  {
+                  "name":  "Avin Kakkar"
+              },
+    "metadata":  {
+                     "description":  "AI job search skills for any LLM: build a verified Professional Bible, define what you want, scrape and rank fresh jobs, evaluate fit 1-5, tailor one-page ATS CVs, prepare applications (never auto-submits), track and follow up, prep interviews.",
+                     "version":  "1.0.0"
+                 },
+    "plugins":  [
+                    {
+                        "name":  "job-hunt-skills",
+                        "source":  "./",
+                        "description":  "AI job search skills for any LLM: build a verified Professional Bible, define what you want, scrape and rank fresh jobs, evaluate fit 1-5, tailor one-page ATS CVs, prepare applications (never auto-submits), track and follow up, prep interviews.",
+                        "category":  "productivity",
+                        "version":  "1.0.0"
+                    }
+                ]
+}

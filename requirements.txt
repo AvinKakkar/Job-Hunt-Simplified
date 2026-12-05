@@ -1,0 +1,8 @@
+# Everything is optional. The ranker, tracker, CV builder and checker use the standard library only.
+
+# Job boards (LinkedIn, Indeed, Glassdoor, Google, ZipRecruiter, Naukri) for scripts/finder/hunt.py
+# Needs Python 3.10+. Without it, Foundit, IIMJobs, Hirist and company career pages still work.
+python-jobspy>=1.1.0; python_version >= "3.10"
+
+# Optional: CV PDF rendering. Without it, build_cv.py uses an installed Chrome/Edge, or you print to PDF.
+# playwright>=1.40  (then: playwright install chromium)

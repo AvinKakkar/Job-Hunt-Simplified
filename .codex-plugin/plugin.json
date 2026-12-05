@@ -1,0 +1,24 @@
+{
+    "name":  "job-hunt-skills",
+    "version":  "1.0.0",
+    "description":  "AI job search skills for any LLM: build a verified Professional Bible, define what you want, scrape and rank fresh jobs, evaluate fit 1-5, tailor one-page ATS CVs, prepare applications (never auto-submits), track and follow up, prep interviews.",
+    "author":  {
+                   "name":  "Avin Kakkar"
+               },
+    "license":  "MIT",
+    "skills":  [
+                   "./skills/apply-assist",
+                   "./skills/auto-prep",
+                   "./skills/career-intake",
+                   "./skills/cv-tailor",
+                   "./skills/interview-prep",
+                   "./skills/job-evaluate",
+                   "./skills/job-hunt",
+                   "./skills/job-scrape",
+                   "./skills/linkedin-profile",
+                   "./skills/positioning",
+                   "./skills/search-setup",
+                   "./skills/switch-motivation",
+                   "./skills/tracker-followup"
+               ]
+}

@@ -1,0 +1,47 @@
+{
+  "name": "Riya Menon",
+  "headline": "Product Marketing and Growth Analyst | Go-to-Market, Consumer Insights, Experimentation",
+  "contact": {
+    "email": "riya.menon@example.com",
+    "phone": "+91 90000 00000",
+    "location": "Bengaluru, India",
+    "linkedin": "linkedin.com/in/example",
+    "portfolio": ""
+  },
+  "summary": "Marketing analyst with 4 years in consumer brands, moving from campaign analytics into product marketing. Ran 40+ A/B tests that lifted checkout conversion by 12%, built the customer segmentation used for 3 product launches, and led consumer research with 1,200+ survey responses. Turns data into clear launch and positioning recommendations for leadership.",
+  "skills": [
+    {"category": "Go-to-Market", "items": "Launch planning, positioning and messaging inputs, pricing research, competitive analysis"},
+    {"category": "Growth and Experimentation", "items": "A/B testing, funnel and cohort analysis, customer segmentation, campaign analytics"},
+    {"category": "Consumer Insights", "items": "Survey design, customer interviews, market research, persona development"},
+    {"category": "Tools", "items": "Google Analytics 4, Advanced Excel, Power BI, Python (pandas), Mixpanel"}
+  ],
+  "experience": [
+    {
+      "title": "Senior Marketing Analyst",
+      "company": "Nimbus Foods (fictional)",
+      "location": "Bengaluru",
+      "dates": "Apr 2023 - Present",
+      "bullets": [
+        "Designed and analysed 40+ A/B tests on the checkout and landing pages, lifting checkout conversion by 12% over 9 months.",
+        "Built the customer segmentation (6 segments, 2M+ customers) used to plan 3 product launches and their messaging.",
+        "Led a consumer study with 1,200+ survey responses and 18 interviews that shaped the positioning of a new snack range."
+      ]
+    },
+    {
+      "title": "Marketing Analyst",
+      "company": "Kestrel Analytics (fictional)",
+      "location": "Bengaluru",
+      "dates": "Jul 2021 - Mar 2023",
+      "bullets": [
+        "Built weekly campaign dashboards for 5 consumer brands in Power BI, cutting reporting time from 6 hours to 1 hour a week.",
+        "Ran competitor tracking across 25 brands each month, feeding quarterly strategy reviews for 3 clients."
+      ]
+    }
+  ],
+  "education": [
+    {"degree": "B.Com (Honours)", "institution": "Example University", "dates": "2018 - 2021", "note": ""}
+  ],
+  "certifications": ["Google Analytics Certification (2024)"],
+  "projects": [],
+  "send_as": "Riya Menon_Product Marketing Analyst_Example Co.pdf"
+}

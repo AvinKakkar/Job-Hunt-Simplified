@@ -1,0 +1,108 @@
+{
+  "_comment": "Example for the fictional sample persona (marketing analyst moving to product marketing / growth). Every field is explained in docs/search-config.md.",
+
+  "profile": {
+    "experience_years": 4,
+    "my_seniority": 2
+  },
+
+  "search": {
+    "queries": [
+      "product marketing manager",
+      "product marketing analyst",
+      "growth analyst",
+      "growth marketing manager",
+      "marketing analytics manager",
+      "go-to-market analyst",
+      "consumer insights analyst"
+    ],
+    "locations": ["Bengaluru, India", "Mumbai, India", "Remote, India"],
+    "country": "india",
+    "boards": ["linkedin", "indeed", "google", "naukri", "foundit", "iimjobs", "hirist"],
+    "foundit_locations": ["bangalore", "mumbai"],
+    "hours_old": 72,
+    "results_per_query": 25,
+    "pause_seconds": 4,
+    "ats_companies": {
+      "greenhouse": [],
+      "lever": [],
+      "ashby": []
+    },
+    "workday": {
+      "enabled": false,
+      "per_run": 5,
+      "pause_seconds": 60,
+      "max_pages": 5,
+      "sites": [
+        {"company": "Example Corp", "tenant": "examplecorp", "wd": "wd1", "site": "External_Careers"}
+      ]
+    },
+    "manual_check": [
+      {"company": "Example Corp", "url": "https://example.com/careers", "note": "Workday, check weekly by hand"}
+    ]
+  },
+
+  "gates": {
+    "currency": "INR",
+    "salary_floor": 1200000,
+    "exp_min": 2,
+    "exp_max": 8,
+    "recency_days": 30,
+    "allow_remote": true,
+    "locations": [
+      {"name": "Bengaluru", "aliases": ["bengaluru", "bangalore"], "state_aliases": ["karnataka", "ka"]},
+      {"name": "Mumbai", "aliases": ["mumbai", "navi mumbai"], "state_aliases": ["maharashtra", "mh"]}
+    ],
+    "broad_location_terms": ["india", "in", "pan india", "multiple locations", "anywhere in india"],
+    "remote_terms": ["remote", "work from home", "wfh", "anywhere"],
+    "exclude_locations": ["remote in the us", "united states", "usa", "us remote", "united kingdom", "emea"],
+    "exclude_titles": [
+      "software engineer", "developer", "data engineer", "sales executive", "telecaller",
+      "inside sales", "account executive", "recruiter", "graphic designer", "intern"
+    ]
+  },
+
+  "fit": {
+    "title_patterns": [
+      "product marketing", "product marketing manager", "growth analyst",
+      "growth marketing", "marketing analytics", "go-to-market", "gtm",
+      "consumer insights", "marketing strategy"
+    ],
+    "skills": [
+      "go-to-market", "positioning", "messaging", "a/b testing", "experimentation",
+      "funnel analysis", "cohort analysis", "customer segmentation", "consumer insights",
+      "market research", "competitive analysis", "pricing", "launch", "campaign analytics",
+      "google analytics", "excel", "power bi", "python", "surveys", "marketing"
+    ],
+    "generic_skills": ["marketing", "excel", "market research", "analytics"],
+    "preferred_sectors": ["d2c", "consumer", "fmcg", "e-commerce", "saas", "fintech"],
+    "demote_terms": ["cold calling", "field sales", "lead generation targets", "night shift"],
+    "salary_target": 1800000,
+    "weights": {"title": 0.40, "skills": 0.25, "sector": 0.15, "recency": 0.10, "salary": 0.10}
+  },
+
+  "seniority": {
+    "levels": {
+      "intern": 0, "trainee": 0, "fresher": 0, "junior": 0, "jr": 0,
+      "associate": 1, "analyst": 1, "executive": 1,
+      "senior": 2, "sr": 2, "specialist": 2, "consultant": 2,
+      "manager": 3, "lead": 3, "principal": 3,
+      "senior manager": 4, "avp": 4,
+      "director": 5, "head": 5, "vice president": 5, "vp": 5,
+      "chief": 6, "cxo": 6, "partner": 6
+    },
+    "generic_title_words": [
+      "senior", "sr", "junior", "jr", "lead", "principal", "staff", "chief", "analyst",
+      "manager", "associate", "executive", "specialist", "officer", "head", "director",
+      "president", "vice", "assistant", "deputy", "and", "of", "the", "&", "global", "team"
+    ],
+    "weak_title_words": ["business", "growth", "market", "marketing", "operations", "research"]
+  },
+
+  "shortlist": {
+    "min_score": 65,
+    "max_items": 25,
+    "per_company": 2,
+    "expire_days": 7
+  }
+}

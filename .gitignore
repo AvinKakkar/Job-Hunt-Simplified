@@ -1,0 +1,18 @@
+# Personal data: never commit
+workspace/*
+!workspace/README.md
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# OS / editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Local tool settings (may hold your own permissions)
+.claude/settings.local.json
